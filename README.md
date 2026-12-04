@@ -48,8 +48,8 @@ usama@dev:~$ ./stats --live
 ```
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hedge-urk&show_icons=true&hide_border=true&bg_color=0b0f0b&title_color=39ff14&icon_color=39ff14&text_color=c8ffc8&ring_color=39ff14&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hedge-urk&layout=compact&hide_border=true&bg_color=0b0f0b&title_color=39ff14&text_color=c8ffc8&langs_count=6" alt="top languages" />
+  <img src="https://raw.githubusercontent.com/hedge-urk/hedge-urk/output/stats.svg?v=2" alt="stats" />
+  <img src="https://raw.githubusercontent.com/hedge-urk/hedge-urk/output/langs.svg?v=2" alt="top languages" />
 </p>
 
 <p align="center">
@@ -62,8 +62,8 @@ usama@dev:~$ ./snake --eat contributions
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hedge-urk/hedge-urk/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/hedge-urk/hedge-urk/output/snake.svg" alt="contribution snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hedge-urk/hedge-urk/output/snake-dark.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/hedge-urk/hedge-urk/output/snake.svg?v=2" alt="contribution snake" />
   </picture>
 </p>
 
