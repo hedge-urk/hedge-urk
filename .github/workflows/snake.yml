@@ -30,7 +30,10 @@ jobs:
         env:
           GH_USER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 src/.github/scripts/stats.py
+          OUT_DIR: cards
+        run: |
+          python3 src/.github/scripts/stats.py
+          sudo cp cards/*.svg dist/
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

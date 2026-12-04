@@ -9,7 +9,7 @@ from html import escape
 
 USER = os.environ["GH_USER"]
 TOKEN = os.environ["GITHUB_TOKEN"]
-OUT = "dist"
+OUT = os.environ.get("OUT_DIR", "dist")
 
 QUERY = """
 query($login: String!) {
