@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="236" viewBox="0 0 400 236">
+<style>text{font-family:'JetBrains Mono','Fira Code',Consolas,'Liberation Mono',monospace;font-size:13px;white-space:pre} .t{font-size:14px;font-weight:700}
+.row{opacity:0;animation:in .4s ease forwards} @keyframes in{to{opacity:1}}
+.bar{transform-origin:left;transform:scaleX(0);animation:grow .9s ease forwards} @keyframes grow{to{transform:scaleX(1)}}</style>
+<rect x=".5" y=".5" width="399" height="235" rx="10" fill="#0b0f0b" stroke="#1f3d1f"/>
+<text x="20" y="30" class="t" fill="#39ff14">$ gh langs --top</text>
+<g class="row" style="animation-delay:0.00s"><text x="20" y="62" fill="#e6ffe6">TypeScript</text><rect x="150" y="52" width="160" height="10" rx="2" fill="#132013"/><rect class="bar" style="animation-delay:0.00s" x="150" y="52" width="121.8" height="10" rx="2" fill="#3178c6"/><text x="322" y="62" fill="#7a8a7a">76.1%</text></g><g class="row" style="animation-delay:0.15s"><text x="20" y="86" fill="#e6ffe6">JavaScript</text><rect x="150" y="76" width="160" height="10" rx="2" fill="#132013"/><rect class="bar" style="animation-delay:0.15s" x="150" y="76" width="28.9" height="10" rx="2" fill="#f1e05a"/><text x="322" y="86" fill="#7a8a7a">18.1%</text></g><g class="row" style="animation-delay:0.30s"><text x="20" y="110" fill="#e6ffe6">CSS</text><rect x="150" y="100" width="160" height="10" rx="2" fill="#132013"/><rect class="bar" style="animation-delay:0.30s" x="150" y="100" width="9.3" height="10" rx="2" fill="#663399"/><text x="322" y="110" fill="#7a8a7a"> 5.8%</text></g>
+</svg>
